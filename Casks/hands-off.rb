@@ -1,6 +1,6 @@
 cask "hands-off" do
-  version "1.3"
-  sha256 "25d5ca62a749d589d926fc70c902cc1ec9eea51e4ccad4001a335a70ce0c3505"
+  version "1.4"
+  sha256 "a8d560d71a663ae466fb4e26289b81d78edb918cb5744060535c1d83a136d0b3"
 
   url "https://github.com/benskaa/hands-off/releases/download/v#{version}/Hands-Off.zip"
   name "Hands Off"
